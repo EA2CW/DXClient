@@ -2,9 +2,13 @@
 
 A simple graphic client for connecting dx cluster nodes (tested on cc-cluster and dxspider) using the classic telnet (any node) or new ssh protocol (only DXspider)
 
-Tested on Debian 12 & 13 with xfce. It is fully written in python 3
+<em>Developed with love mainly by IA (Juanita) and carefully tuned by Mikel EA2CW</em>
 
-With love by Mikel EA2CW and mainly IA (Juanita)
+* Fully written in python
+  
+* It has been already tested on Debian 12 & 13 with xfce. 
+
+[Castellano - Spanish](../LEEME.md)
 
 # Previous requisites
 
