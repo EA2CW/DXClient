@@ -14,11 +14,9 @@ Antes de poder usarlo, debe estar instalado python3. En Debian:
   
     sudo apt install python3
 
-Ademas se necesita instalar los siguientes módulos python:
+Ademas se necesita instalar los módulos python python3-tk y python3-paramiko 
 
-python3-tk & python3-paramiko 
-
-En Debian utilice el siguiente comando:
+En Debian utilice el siguiente comando para instalarlos:
 
     sudo apt install python3-tk python3-paramiko
 
