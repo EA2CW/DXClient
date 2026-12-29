@@ -1,66 +1,69 @@
-DXCLIENT
-========
-Un cliente gráfico simple para conectarse a nodos de la red DX cluster (probado en nodos CC-Cluster y DXSpider) utilizando el protocolo telnet clásico o el nuevo protocolo ssh (solo con nodos DXSpider) 
+# DXCLient
 
-A simple graphic client for connecting dx cluster nodes (tested on cc-cluster and dxspider) using the classic telnet (any node) or new ssh protocol (only DXspider)
+Un cliente gráfico simple para conectarse a nodos de la red DX cluster (probado en nodos CC-Cluster y DXSpider) utilizando el protocolo telnet clásico o el nuevo protocolo ssh (solo con nodos DXSpider) 
 
 El programa ha sido probado en Debian 12 y 13 con Xfce y Python3 ver 3.13
 
-Requisitos previos:
-===================
+# Requisitos previos:
+
 Antes de poder usarlo, debe instalar Python3. En Debian:
-
-    sudo apt udpate
-  
+<pre>
+    sudo apt udpate  
     sudo apt install python3
-
-Además hace falta instalar los módulos python: python3-tk y python3-paramiko 
+</pre>
+Además hace falta instalar los módulos python: <b>python3-tk</b> y <b>python3-paramiko</b>
 
 En Debian utilice el siguiente comando para instalarlos:
+   <pre>sudo apt install python3-tk python3-paramiko</pre>
 
-    sudo apt install python3-tk python3-paramiko
+# Instalacion:
 
-Instalacion:
-============
 Copie los ficheros dxclient.py y default.conf.issue en cualquier directorio en el que tenga permiso de escritura. 
 
 Por ejemplo: 
+<pre>
     mkdir ~/dxclient 
+    
     cd ~/dxclient
+    
     cp dxclient.py .
+    
     cp default.conf.issue .
-  
+</pre>
+
 Asegurese de que el fichero dxclient.py tiene permiso para ejecutarse (siguiendo con el ejemplo):
-    chmod u+x ~/dxclient/dxclient.py
+
+    <pre>chmod u+x ~/dxclient/dxclient.py</pre>
 
 Copie el fichero de configuración por defecto default.conf en el mismo directorio donde haya instalado el fichero dxclient.py.
 
 Tras editarlo con sus parametros, protejalo de forma que solo el usuario pueda acceder a el con la orden:
 
-  chmod 600 ~/dxclient/*.conf     # password is on plain text in the .conf files.
+  <pre>chmod 600 ~/dxclient/*.conf     # password is on plain text in the .conf files.</pre>
 
 En el directorio existe un fichero de configuracion de ejemplo. Puede copiarlo y editarlo con:
-
+<pre>
       cp ~/dxclient/default.conf.issue ~/dxclient/default.conf
-  
+    
       nano ~/dxclient/default.conf
-  
-Uso del programa: 
-================
-Ejecute el programa desde el directorio donde lo haya instalado de cualquiera de las siguientes formas:
+</pre>
 
+# Uso del programa: 
+
+Ejecute el programa desde el directorio donde lo haya instalado de cualquiera de las siguientes formas:
+<pre>
       ./dxclient.py                                 # usa default.conf by default
   
       ./dxclient.py ea2cw-4.conf                    # any .conf file. Read default.conf.issue for example
   
       ./dxclient.py my.conf host puerto usuario   # los parámetros mandan sobre el fichero
+</pre>
 
-Notas
-=====
+# Notas
 
 <b>Antes de usarlo:</b>
 
-Hacer "chmod u+x dxclient.py" y "./dxclient.py" o ejecutar como "python3 ./dxclient.py"
+Hacer ejecutable el fichero .py con: <b>chmod u+x dxclient.py</b> y <b>./dxclient.py</b> o ejecutar como <b>python3 ./dxclient.py</b> si no quiere hacerlo ejecutable.
 
 El fichero de configuracion por defecto es "default.conf"
 
