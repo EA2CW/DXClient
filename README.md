@@ -37,19 +37,25 @@ Se puede arrancar de varias formas:
 
 # Notas
 
-Antes de usarlo, hacer <pre>chmod u+x dxclient.py</pre> y <pre>./dxclient.py</pre> o ejecutarlo como <pre>python3 ./dxclient.py</pre>
+- Antes de usarlo, en el directorio donde haya copiado el fichero, teclee <b>chmod u+x dxclient.py</b> y <b>./dxclient.py</b> para hacerlo ejecutable o ejecútelo como <b>python3 ./dxclient.py</b> si no.
 
-El fichero de configuracion por defecto es <b>default.conf</b>
+- In <b>ssh</b> mode, if you don't want to use passwords, you must send to the node sysop your openssh public file (usually at <pre>~/.ssh/something.pub</pre> (Find out how to generate your own ssh key pair files on the net)
+
+Otherwise, you must register to the node you are trying to conect and the sysop will register and send you a password which you must later type on your <b>.conf</b> connect file for that particular node. 
+
+This password will be valid on that node on both type of connections, <b>telnet</b> and <b>ssh</b>.
+
+- El fichero de configuracion por defecto es <b>default.conf</b>
 
 Puedes usar el fichero <b>default.conf.issue</b> como referencia y crear un nuevo <b>default.conf</b> a partir de el. Despues puedes crear distintos ficheros <b>filename1.conf</b>, <b>filename2.conf</b> con un editor de textos o con la opción "Settings" de la aplicacion, que permite guardar las distintas configuraciones en ficheros .conf.
 
-El fichero de configuracion se puede incluir como primer parámetro en la línea de comandos y debe terminar en .conf
+- El fichero de configuracion se puede incluir como primer parámetro en la línea de comandos y debe terminar en <b>.conf</b> ej: <b>./dxclient.py ea2cw-4.conf</b>
 
-Los ficheros "*.conf" deben colocarse en el mismo directorio que el fichero ejecutable <b>dxclient.py</b>
+- Los ficheros <b>.conf</b> deben colocarse en el mismo directorio que el fichero ejecutable <b>dxclient.py</b>
 
-<b>Primer arranque</b>: Conviene hacerlo desde una ventana del S.O. para ver si existen errores. 
+- <b>Primer arranque</b>: Conviene hacerlo desde una ventana del S.O. para ver si existen errores. 
 
-<b>Login usando telnet</b>: envía el usuario cuando el nodo lo pide (login:). Si pide contraseña (password:), usa la del fichero o la pregunta en una ventana emergente.
+- <b>Login usando telnet</b>: envía el usuario cuando el nodo lo pide (login:). Si pide contraseña (password:), usa la del fichero o la pregunta en una ventana emergente.
 
 <b>Eco local</b>: si en conexiones telnet se ven las órdenes repetidas, poner el parametro "eco_local = no" en el fichero .conf
 
