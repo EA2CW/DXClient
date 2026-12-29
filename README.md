@@ -8,7 +8,7 @@ A simple graphic client for connecting dx cluster nodes (tested on cc-cluster an
   
 * It has been already tested on Debian 12 & 13 with xfce. 
 
-[Castellano - Spanish](../LEEME.md)
+[Instrucciones en castellano - spanish](./LEEME.md)
 
 # Previous requisites
 
