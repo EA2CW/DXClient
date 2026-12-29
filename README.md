@@ -39,15 +39,15 @@ Se puede arrancar de varias formas:
 
 - Antes de usarlo, en el directorio donde haya copiado el fichero, teclee <b>chmod u+x dxclient.py</b> y <b>./dxclient.py</b> para hacerlo ejecutable o ejecútelo como <b>python3 ./dxclient.py</b> si no.
 
-- In <b>ssh</b> mode, if you don't want to use passwords, you must send to the node sysop your openssh public file (usually at <pre>~/.ssh/something.pub</pre> (Find out how to generate your own ssh key pair files on the net)
+- In <b>ssh</b> mode, if you don't want to use passwords, you must send to the node sysop your openssh public file usually located at: <pre>~/.ssh/something.pub</pre> (If you don't know what are we talking about, find out how to generate your own ssh key pair files on the Internet).
 
-Otherwise, you must register to the node you are trying to conect and the sysop will register and send you a password which you must later type on your <b>.conf</b> connect file for that particular node. 
+  Otherwise, you must register to the node you are trying to conect and the sysop will register and send you a password which you must later include on your <b>.conf</b> file for connecting to that particular node. 
 
-This password will be valid on that node on both type of connections, <b>telnet</b> and <b>ssh</b>.
+  This password will be valid on that node on both type of connections, <b>telnet</b> and <b>ssh</b>.
 
 - El fichero de configuracion por defecto es <b>default.conf</b>
 
-Puedes usar el fichero <b>default.conf.issue</b> como referencia y crear un nuevo <b>default.conf</b> a partir de el. Despues puedes crear distintos ficheros <b>filename1.conf</b>, <b>filename2.conf</b> con un editor de textos o con la opción "Settings" de la aplicacion, que permite guardar las distintas configuraciones en ficheros .conf.
+  Puedes usar el fichero <b>default.conf.issue</b> como referencia y crear un nuevo <b>default.conf</b> a partir de el. Despues puedes crear distintos ficheros <b>filename1.conf</b>, <b>filename2.conf</b> con un editor de textos o con la opción "Settings" de la aplicacion, que permite guardar las distintas configuraciones en ficheros .conf.
 
 - El fichero de configuracion se puede incluir como primer parámetro en la línea de comandos y debe terminar en <b>.conf</b> ej: <b>./dxclient.py ea2cw-4.conf</b>
 
