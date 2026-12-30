@@ -1,4 +1,4 @@
-# DXCLient
+# EA2CW DXClient
 
 Un cliente gráfico simple para conectarse a nodos de la red DX cluster (probado en nodos CC-Cluster y DXSpider) utilizando el protocolo telnet clásico o el nuevo protocolo ssh (solo con nodos DXSpider) 
 
