@@ -1,6 +1,6 @@
 # DXClient
 
-A simple graphic client for connecting dx cluster nodes (tested on cc-cluster and dxspider) using the classic telnet (any node) or new ssh protocol (only DXspider)
+A simple & light GUI for connecting dx cluster nodes (tested on cc-cluster and dxspider) using the classic telnet (any node) or new ssh protocol (only DXSpider one)
 
 <em>Developed with love mainly by IA (Juanita) and carefully tuned by Mikel EA2CW</em>
 
@@ -58,4 +58,3 @@ Se puede arrancar de varias formas:
 - <b>Login usando telnet</b>: envía el usuario cuando el nodo lo pide (login:). Si pide contraseña (password:), usa la del fichero o la pregunta en una ventana emergente.
 
 - <b>Eco local</b>: si en conexiones telnet se ven las órdenes repetidas, poner el parametro "eco_local = no" en el fichero .conf
-
