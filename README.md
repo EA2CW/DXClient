@@ -23,7 +23,10 @@ In Debian use:
 Then limit access to the config files with:
 <pre>chmod 600 *.conf     # password is on plain text in the .conf files</pre>
 
-# Uso: 
+# Install
+  Just uncompress all the files on any writable directory
+  Must be at least dxclient.py and default.conf (copy and modify from default.conf.issue) The .dxclient_known_hosts is only necessary for ssh pub keys connections
+# Uso 
 
 Se puede arrancar de varias formas:
 
