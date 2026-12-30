@@ -1,11 +1,12 @@
 [cluster]
-type = telnet # valid options: telnet/ssh
-host = cluster.gautxori.com # IP or host name
-puerto = 7373 
-usuario = EA2CW-12
+type = telnet # telnet or ssh
+host = cluster2.gautxori.com # ip or host name
+puerto = 8302 
+usuario = USER-12
 password = TuPassw0rd
+keyfile = ~/.ssh/YourPrivateKeyFile
 codificacion = utf-8
 pty = yes
-eco_local = no # local echo yes/no
-tam_fuente = 11 # Font size
-autoconectar = no # autoconnect on program startup with default.conf file parameters yes7no
+eco_local = no # yes or no
+tam_fuente = 11
+autoconectar = no # autoconnect on program startup with default.conf file parameters
