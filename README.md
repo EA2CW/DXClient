@@ -57,5 +57,5 @@ Se puede arrancar de varias formas:
 
 - <b>Login usando telnet</b>: envía el usuario cuando el nodo lo pide (login:). Si pide contraseña (password:), usa la del fichero o la pregunta en una ventana emergente.
 
-<b>Eco local</b>: si en conexiones telnet se ven las órdenes repetidas, poner el parametro "eco_local = no" en el fichero .conf
+- <b>Eco local</b>: si en conexiones telnet se ven las órdenes repetidas, poner el parametro "eco_local = no" en el fichero .conf
 
