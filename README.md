@@ -1,6 +1,6 @@
 # DXClient
 
-A simple & light GUI for connecting to dx cluster nodes (tested on cc-cluster and dxspider) using the classic telnet (any node) or new ssh protocol (only DXSpider one)
+A simple & light GUI for connecting to dx cluster nodes (tested on cc-cluster and dxspider) using the classic telnet (any node) or new ssh protocol (only on DXSpider new nodes)
 
 <em>Developed with love mainly by IA (Juanita) and carefully tuned by Mikel EA2CW</em>
 
